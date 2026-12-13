@@ -1,0 +1,4 @@
+interface:
+  display_name: "阿辉的产品精修"
+  short_description: "V3.3 原图加编号出样，选图后静默提纯白底裁片，逐张交付高清原图"
+  default_prompt: "使用 $ahui-product-retouch 在当前聊天用这些产品实拍制作两张四宫格小样，标上 1–8 供我选择。等我选好编号后，只把选中的无编号小样裁片和对应产品实拍一起送入高清重绘，逐张交付。"

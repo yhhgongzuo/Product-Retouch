@@ -1,0 +1,43 @@
+{
+  "version": "3.3",
+  "files": {
+    "ahui-product-retouch": {
+      "agents/openai.yaml": "21c9217484d240ed501ca626b62ce286c6dc50c2acf16700f22eeb47aab02a8b",
+      "licenses/brand-shoot-kit-LICENSE.txt": "b97f7f02fb08e011c0c3700cefea92d390b15cb9b7acff1c5c007c474074b1f9",
+      "licenses/ecom-forge-LICENSE.txt": "2cf8db1218d942c7b688edddda19730629ebacd81253671ad239f66e5603301e",
+      "licenses/ecommerce-image-skills-LICENSE.txt": "afb520f330a5123b6e276ecfa42e737f342fde64f29a7d60206c90a0d0e085e2",
+      "licenses/ecommerce-image-suite-LICENSE.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "licenses/ecommerce-product-image-cn-LICENSE.txt": "eebeca676bc7a4b4be9f4bfef239bf2956a705030d3111c8fa612316e8a79421",
+      "licenses/ecommerce-skills-LICENSE.txt": "3014abe31252b56757c23b5bb0a70ebe39802c7798d08a24454e011c811d64d1",
+      "licenses/equipment-six-view-LICENSE.txt": "c63aba6fc160bce9d352b9b04390426896f019ddbeb3802fbeb7f3e3773d48f1",
+      "licenses/nanyin-ecommerce-image-LICENSE.txt": "e9006e981e76f0419cc402e8b3ca0d25db6f7715da72cba586110c03fc06cbab",
+      "licenses/onmodel-LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "licenses/onmodel-NOTICE.txt": "7418dd432d8ebef0a9027c0d71a017a805d9adce0e3a2def3ef1880b8792a108",
+      "licenses/product-visual-studio-LICENSE.txt": "bcf0f7c31a1beeb10056e0911afd8388a5d392b0714b83b2971ecf641d0e1dde",
+      "licenses/SOURCES.md": "d8ea6bdee36311f4797acf6c761831467d24825909e5b2deca40cd1879668beb",
+      "references/categories/beauty.md": "5e2f255fb417c5d8088b8f07faa01aa4cf9638e5103132d45108e96d7996e27a",
+      "references/categories/digital-accessories.md": "ccbbdacda7d1c19063acc2ab6ee16bd79c3a7c66f04e2096c3be992e0866d3e3",
+      "references/categories/fashion.md": "caf7c99d78d46242920478391748cd2768e6fb8c987ce34e29f04d9620e439a3",
+      "references/categories/food-beverage.md": "c3563d919584d58e26184942922c5122cf752be0b1de8814dbe1f575fe15771d",
+      "references/categories/home-lifestyle.md": "ba6c35241228788d75546e686386c5c1f08080630fa09d2912a1464e31f99e40",
+      "references/categories/human-photography.md": "6d3097db1b41801583cd5ee0e2ec55faec13f597ccc9ef9ec9989749972d488b",
+      "references/categories/pet-supplies.md": "e8091904ac285065d01399e09440e404f0f7e6deb65960558db23680ff03e995",
+      "references/categories/sports-outdoor.md": "9fcf332ec281bb176edfd38c7b79f36ac1d6566ff010b32b2af36e6dc986f100",
+      "references/commercial-photography.md": "079c9caa78caae82276575d2b6d45bda2c536426927d58b64c74d49321119abc",
+      "references/interaction.md": "ed85bb91ae3535beca5052226eb83644a11206f5f9b092b038038fa55d236785",
+      "references/repair.md": "dab9a9906f620b4de05017c5e89c3d92e469d78be09e894b3f83bae43bc87c8c",
+      "references/run.md": "c5f8615021dfcc96eda58fdd63d11de6df5941558bf1569905c498e0189d6505",
+      "references/visual.md": "5a22cdfe5abda0a182d4a29cc094afd770ab127b02228d5124f07a2c15d50fca",
+      "scripts/retouch.py": "eb5221741c63e36f4b25a73225dbf4fbe6e7337e8e0be5b8c0812112ecaecdc1",
+      "SKILL.md": "3f7e30908fb2186b4cfd46a1a9485a2ff8112ed1b43752c37db3f4652047ce8a"
+    },
+    "ahui-product-repair": {
+      "agents/openai.yaml": "d64d78466d20e25867228af9fe7663a26f0800f390925e21c4089ae564bd8d90",
+      "assets/preview/template.html": "d379757f260fe14fd52e648e93ff7fdb0e528384fe1afea25e61077795d92432",
+      "references/prompt.md": "b3e3ceb403a0966fb78ede6b3e68e0cf178b71bf719bb239c12966ea507bbda9",
+      "scripts/patch.py": "dbfa759757258b23ec3c10c81a7e893de8a917c232e8db9e641304e72a526a63",
+      "SKILL.md": "b30599602a14125e7178ff23ccf549041c339b89dc874d49d505d752a0f997c4"
+    }
+  },
+  "host_rules_sha256": "9e1ca89f72d225738e0fb1fa33045dd5ad42fce14bb6676742ea39528d79be12"
+}
